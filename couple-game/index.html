@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Date Night</title>
+<meta name="claude:search" content="A two-player 3D couple game that runs in the browser. Build two adult characters (face, body, hair, skin tone, clothes), then share a keyboard or a phone to walk around a rooftop, a flat and a beach, hug, kiss, slow dance, roast each other and play three mini-games. Dating sim, life sim, co-op, local multiplayer.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="3D view of the couple"></canvas>
+<div id="load"><b>Date Night</b><p id="loadmsg">Getting ready</p><i><u id="bar"></u></i></div>
+
+<main id="title" hidden>
+  <h1>Date Night</h1>
+  <p>Build the two of you, pick a spot, share the controls.</p>
+  <div class="modes" id="modes"></div>
+  <button id="tocreate" class="big">Build your couple</button>
+  <button id="quick" class="link">Skip, just start the date</button>
+</main>
+
+<section id="creator" hidden aria-label="Character creator">
+  <header><div id="who" class="seg"></div><button id="rand">Shuffle</button><button id="reset">Reset</button></header>
+  <nav id="tabs" class="seg"></nav>
+  <div id="fields"></div>
+  <footer><button id="done" class="big">Go on the date</button></footer>
+</section>
+
+<section id="hud" hidden>
+  <div id="top">
+    <div id="places" class="seg"></div>
+    <div id="love"><span id="lovename"></span><i><u id="lovebar"></u></i></div>
+    <div class="tools"><button id="play"></button><button id="edit">Edit looks</button><button id="mute">Sound on</button></div>
+  </div>
+  <div id="p0" class="side left"></div>
+  <div id="p1" class="side right"></div>
+  <div id="note" role="status"></div>
+</section>
+<div id="bubbles"></div>
+<section id="mini" hidden></section>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
